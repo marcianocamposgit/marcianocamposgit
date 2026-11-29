@@ -1,6 +1,6 @@
 ## Olá, eu sou o Marciano Campos
 
-Analista de Engenharia de Testes & Desenvolvedor de Software com mais de 15 anos em ambientes industriais.
+Analista de Engenharia de Testes & Desenvolvedor de Software com mais de 15 anos em tecnologia da informação e automação industrial.
 
 Comecei na eletrônica e no suporte técnico, passei por automação, engenharia de testes em fábricas de notebooks e SSDs, e hoje desenvolvo as ferramentas que faltam no processo. Trabalho com C# .NET, Python, PowerShell e JavaScript — do levantamento com o usuário até o .exe na mão dele.
 
