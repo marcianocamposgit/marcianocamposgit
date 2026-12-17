@@ -9,7 +9,7 @@ Analista de Engenharia de Testes & Desenvolvedor de Software.
 
 ### Foco atual
 
-Orquestração de LLMs, agentes de IA e automação inteligente — construindo ferramentas de linha de comando que conectam modelos de linguagem a processos reais. Estudando RAG, tool calling, MCP e arquiteturas multi-agente com CrewAI e LangGraph.
+Orquestração de LLMs, agentes de IA e automação inteligente,  construindo ferramentas de linha de comando que conectam modelos de linguagem a processos reais. Estudando RAG, tool calling, MCP e arquiteturas multi-agente com CrewAI e LangGraph.
 
 ---
 
